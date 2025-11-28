@@ -1,0 +1,11 @@
+id,date,time,state,city,weather,road_condition,vehicle_type,num_vehicles,injuries,fatalities,alcohol_involved,speeding,survivors
+1,2024-01-05,18:30,Maharashtra,Mumbai,Rain,Wet,Car,2,3,0,No,Yes,2
+2,2024-02-11,22:15,Karnataka,Bangalore,Clear,Dry,Bike,1,1,1,No,Yes,0
+3,2024-03-20,14:45,Delhi,New Delhi,Fog,Wet,Truck,3,4,1,Yes,No,2
+4,2024-04-02,09:10,Tamil Nadu,Chennai,Clear,Dry,Car,2,0,0,No,No,2
+5,2024-04-25,23:40,Gujarat,Ahmedabad,Clear,Dry,Bike,1,1,0,Yes,Yes,1
+6,2024-05-11,16:20,Rajasthan,Jaipur,Wind,Dry,Car,2,2,0,No,No,2
+7,2024-05-30,19:50,UP,Kanpur,Rain,Wet,Bus,4,10,2,No,Yes,8
+8,2024-06-10,20:30,Maharashtra,Pune,Clear,Dry,Car,1,1,0,No,No,1
+9,2024-07-03,08:25,Kerala,Kochi,Fog,Wet,Truck,3,5,1,Yes,No,2
+10,2024-07-22,13:55,Haryana,Gurugram,Clear,Dry,Car,2,0,0,No,No,2
